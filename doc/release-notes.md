@@ -15,7 +15,7 @@ Use the PubSub+ Connector to leverage PubSub+ Event Broker (event streaming) and
 
 ### Fixed Issues
 * Upgraded library dependency `com.solacesystems:sol-jcsmp` from 10.29.0 to 10.30.2.
-* Upgraded third-party dependencies to address reported security vulnerabilities: Netty 4.2.21.Final, Jackson 2.21.9, ASM 9.11.1, Kotlin stdlib 2.5.0, OpenTelemetry 1.67.0 (with Solace OpenTelemetry JCSMP Integration 1.2.1) and Guava 33.8.0-jre. (DATAGO-162185)
+* Upgraded third-party dependencies to address reported security vulnerabilities: Netty 4.2.22.Final, Jackson 2.21.9, ASM 9.11.1, Kotlin stdlib 2.5.0, OpenTelemetry 1.67.0 (with Solace OpenTelemetry JCSMP Integration 1.2.1) and Guava 33.8.0-jre. (DATAGO-162185)
 
 ## v1.8.1
 **Dec 31, 2025**
